@@ -205,7 +205,7 @@ The presentation explains the main idea of the project, its architecture, algori
 
 **Video Recording:**
 
-[Watch Project Demonstration]([audio1983488394.m4a](../../Documents/Zoom/2026-12-06%2018.21.51%20Zoom%20Meeting%20%D0%90%D1%82%D0%B0%D0%B9%20%D0%AD%D1%80%D0%BA%D0%B8%D0%BD%D0%BE%D0%B2/audio1983488394.m4a))
+[Watch Project Demonstration](https://zoommate.zoom.us/ai-computer/?from=client_tab_open#/meetings/1797181468973)
 
 The video should demonstrate:
 
