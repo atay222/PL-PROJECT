@@ -205,7 +205,30 @@ The presentation explains the main idea of the project, its architecture, algori
 
 **Video Recording:**
 
-[Watch Project Demonstration](https://us05web.zoom.us/launch/jc/88478285129)
+[Watch Project Demonstration](Атай Эркинов приглашает вас на запланированную конференцию: Zoom.
+
+Тема: Атай Эркинов: конференция Zoom
+Время: 13 дек. 2026 08:30 AM Asia/Bishkek
+        Раз в неделю в Вск, Пнд, Вт, Ср, Чтв, 110 событие(й)
+Измененные события:
+        13 дек. 2026 08:30 AM (обновлено)
+Загрузите и импортируйте следующие файлы iCalendar (.ics) в вашу систему календарного планирования.
+Еженедельно: https://us05web.zoom.us/meeting/tZcoduytqTgvEtFbxrBcJGXTZIib7XaAl8kD/ics?icsToken=DG9sx8LuvBsUEdu0SAAALAAAALyMNDyBhOPIboYYY5nP-PkT6V4sL_f0BqG7evr7seZJtyy3FBcAQI8CvJaTziLOeq6SzkR4yvoR4frDRzAwMDAwMg
+
+Присоединиться к конференции Zoom
+https://us05web.zoom.us/j/83515573585?pwd=ah69cDUtKHDD6TZlsmO17Ir6EteqPt.1
+
+Ссылка на чат конференции
+https://us05web.zoom.us/launch/jc/83515573585
+
+Посмотреть аналитику конференции
+https://us05web.zoom.us/launch/edl?muid=883f3d35-8dbb-48cc-b43a-ed5925d87607
+
+Идентификатор конференции: 835 1557 3585
+Код доступа: 2pdaqC
+
+
+)
 
 The video should demonstrate:
 
